@@ -1,0 +1,13 @@
+weights: { ta: 0.6, fa: 0.2, news: 0.2 }
+gates:
+  freq_min: 1000
+  stack_ratio_min: 1.2
+  last_vs_iep: "ge"
+fast_trade:
+  atr_target_pct: 0.018
+  stop_pct: 0.02
+  trail_ticks_after_tp1: 2
+sizing:
+  score_8_up: 0.10
+  score_6_8: 0.06
+  score_below_6: 0.00
